@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-02 22:20:21",
-    "total": 8823,
-    "latest_issue": "2026322",
-    "latest_number": "784",
+    "updated": "2026-12-04 00:24:36",
+    "total": 8824,
+    "latest_issue": "2026323",
+    "latest_number": "683",
     "algorithm": "B系统v2 · 专家库选优（238专家库 → Top14加权投票, win=100, γ=1.0）",
     "algo_version": "Bv2_lib1000",
     "pool_size": 238,
@@ -16,26 +16,26 @@
     "full_base": 90.0
   },
   "prediction": {
-    "target_issue": "2026323",
-    "last_issue": "2026322",
-    "last_draw": "784",
+    "target_issue": "2026324",
+    "last_issue": "2026323",
+    "last_draw": "683",
     "kill": 6,
     "top3": [
       6,
       5,
-      0
+      3
     ],
     "votes": [
+      1.92,
+      1.91,
+      0.0,
       1.94,
-      0.95,
       0.0,
-      0.97,
-      0.95,
-      3.84,
-      3.88,
-      0.95,
+      2.87,
+      2.89,
+      0.96,
       0.0,
-      0.0
+      0.95
     ],
     "n_experts": 14,
     "m": 14,
@@ -46,7 +46,7 @@
         "rank": 1,
         "name": "3*s3+1*mxmd+2*sbL10+4",
         "fam": "ABC",
-        "kill": 5,
+        "kill": 6,
         "weight": 0.98,
         "rate_win": 98.0,
         "rate_all": 95.8,
@@ -56,7 +56,7 @@
         "rank": 2,
         "name": "3*bsg2+2*mxmd+1*SP10+7",
         "fam": "B",
-        "kill": 0,
+        "kill": 3,
         "weight": 0.98,
         "rate_win": 98.0,
         "rate_all": 95.0,
@@ -66,7 +66,7 @@
         "rank": 3,
         "name": "3*bp+2*mxmn+2*bsgL10+6",
         "fam": "ABC",
-        "kill": 3,
+        "kill": 0,
         "weight": 0.97,
         "rate_win": 97.0,
         "rate_all": 95.4,
@@ -74,59 +74,59 @@
       },
       {
         "rank": 4,
-        "name": "3*d3+1*bh+1*bsL10+1",
-        "fam": "AC",
-        "kill": 6,
-        "weight": 0.97,
-        "rate_win": 97.0,
-        "rate_all": 96.0,
-        "hits": 480
-      },
-      {
-        "rank": 5,
-        "name": "3*S+3*md+1*sum4+7",
-        "fam": "A",
-        "kill": 6,
-        "weight": 0.97,
-        "rate_win": 97.0,
-        "rate_all": 95.2,
-        "hits": 476
-      },
-      {
-        "rank": 6,
-        "name": "3*S10+3*md+1*sum4+7",
-        "fam": "A",
-        "kill": 6,
-        "weight": 0.97,
-        "rate_win": 97.0,
-        "rate_all": 95.2,
-        "hits": 476
-      },
-      {
-        "rank": 7,
         "name": "3*s2+3*sum4+3*mxmn+5",
         "fam": "AB",
         "kill": 6,
-        "weight": 0.97,
-        "rate_win": 97.0,
-        "rate_all": 95.4,
-        "hits": 477
-      },
-      {
-        "rank": 8,
-        "name": "3*d12+3*bL+3*SPL10+3",
-        "fam": "BC",
-        "kill": 0,
         "weight": 0.96,
         "rate_win": 96.0,
         "rate_all": 95.4,
         "hits": 477
       },
       {
+        "rank": 5,
+        "name": "3*S10+3*md+1*sum4+7",
+        "fam": "A",
+        "kill": 5,
+        "weight": 0.96,
+        "rate_win": 96.0,
+        "rate_all": 95.2,
+        "hits": 476
+      },
+      {
+        "rank": 6,
+        "name": "3*S+3*md+1*sum4+7",
+        "fam": "A",
+        "kill": 5,
+        "weight": 0.96,
+        "rate_win": 96.0,
+        "rate_all": 95.2,
+        "hits": 476
+      },
+      {
+        "rank": 7,
+        "name": "3*d12+3*bL+3*SPL10+3",
+        "fam": "BC",
+        "kill": 1,
+        "weight": 0.96,
+        "rate_win": 96.0,
+        "rate_all": 95.4,
+        "hits": 477
+      },
+      {
+        "rank": 8,
+        "name": "3*d3+1*bh+1*bsL10+1",
+        "fam": "AC",
+        "kill": 7,
+        "weight": 0.96,
+        "rate_win": 96.0,
+        "rate_all": 96.0,
+        "hits": 480
+      },
+      {
         "rank": 9,
         "name": "2*sL+2*db+1*bsgL10+5",
         "fam": "C",
-        "kill": 5,
+        "kill": 3,
         "weight": 0.96,
         "rate_win": 96.0,
         "rate_all": 95.0,
@@ -134,9 +134,9 @@
       },
       {
         "rank": 10,
-        "name": "2*So+2*Sm3+2*gL+5",
-        "fam": "ABC",
-        "kill": 7,
+        "name": "2*s3+1*sum4+2*S3+6",
+        "fam": "AB",
+        "kill": 5,
         "weight": 0.95,
         "rate_win": 95.0,
         "rate_all": 95.6,
@@ -146,7 +146,7 @@
         "rank": 11,
         "name": "2*sh+2*sbL10+2*gsL10+9",
         "fam": "C",
-        "kill": 5,
+        "kill": 1,
         "weight": 0.95,
         "rate_win": 95.0,
         "rate_all": 95.4,
@@ -154,19 +154,19 @@
       },
       {
         "rank": 12,
-        "name": "3*b3+1*sg+3*P2+5",
-        "fam": "A",
-        "kill": 4,
+        "name": "2*So+2*Sm3+2*gL+5",
+        "fam": "ABC",
+        "kill": 9,
         "weight": 0.95,
         "rate_win": 95.0,
-        "rate_all": 95.2,
-        "hits": 476
+        "rate_all": 95.6,
+        "hits": 478
       },
       {
         "rank": 13,
         "name": "1*d2+2*sh+3*SPL10+2",
         "fam": "AC",
-        "kill": 5,
+        "kill": 6,
         "weight": 0.95,
         "rate_win": 95.0,
         "rate_all": 95.6,
@@ -176,7 +176,7 @@
         "rank": 14,
         "name": "2*d1+3*SP10+1*dSA+8",
         "fam": "ABC",
-        "kill": 1,
+        "kill": 0,
         "weight": 0.95,
         "rate_win": 95.0,
         "rate_all": 95.6,
@@ -190,7 +190,7 @@
       "rank": 1,
       "name": "3*s3+1*mxmd+2*sbL10+4",
       "fam": "ABC",
-      "kill": 5,
+      "kill": 6,
       "weight": 0.98,
       "rate_win": 98.0,
       "rate_all": 95.8,
@@ -200,7 +200,7 @@
       "rank": 2,
       "name": "3*bsg2+2*mxmd+1*SP10+7",
       "fam": "B",
-      "kill": 0,
+      "kill": 3,
       "weight": 0.98,
       "rate_win": 98.0,
       "rate_all": 95.0,
@@ -210,7 +210,7 @@
       "rank": 3,
       "name": "3*bp+2*mxmn+2*bsgL10+6",
       "fam": "ABC",
-      "kill": 3,
+      "kill": 0,
       "weight": 0.97,
       "rate_win": 97.0,
       "rate_all": 95.4,
@@ -218,59 +218,59 @@
     },
     {
       "rank": 4,
-      "name": "3*d3+1*bh+1*bsL10+1",
-      "fam": "AC",
-      "kill": 6,
-      "weight": 0.97,
-      "rate_win": 97.0,
-      "rate_all": 96.0,
-      "hits": 480
-    },
-    {
-      "rank": 5,
-      "name": "3*S+3*md+1*sum4+7",
-      "fam": "A",
-      "kill": 6,
-      "weight": 0.97,
-      "rate_win": 97.0,
-      "rate_all": 95.2,
-      "hits": 476
-    },
-    {
-      "rank": 6,
-      "name": "3*S10+3*md+1*sum4+7",
-      "fam": "A",
-      "kill": 6,
-      "weight": 0.97,
-      "rate_win": 97.0,
-      "rate_all": 95.2,
-      "hits": 476
-    },
-    {
-      "rank": 7,
       "name": "3*s2+3*sum4+3*mxmn+5",
       "fam": "AB",
       "kill": 6,
-      "weight": 0.97,
-      "rate_win": 97.0,
-      "rate_all": 95.4,
-      "hits": 477
-    },
-    {
-      "rank": 8,
-      "name": "3*d12+3*bL+3*SPL10+3",
-      "fam": "BC",
-      "kill": 0,
       "weight": 0.96,
       "rate_win": 96.0,
       "rate_all": 95.4,
       "hits": 477
     },
     {
+      "rank": 5,
+      "name": "3*S10+3*md+1*sum4+7",
+      "fam": "A",
+      "kill": 5,
+      "weight": 0.96,
+      "rate_win": 96.0,
+      "rate_all": 95.2,
+      "hits": 476
+    },
+    {
+      "rank": 6,
+      "name": "3*S+3*md+1*sum4+7",
+      "fam": "A",
+      "kill": 5,
+      "weight": 0.96,
+      "rate_win": 96.0,
+      "rate_all": 95.2,
+      "hits": 476
+    },
+    {
+      "rank": 7,
+      "name": "3*d12+3*bL+3*SPL10+3",
+      "fam": "BC",
+      "kill": 1,
+      "weight": 0.96,
+      "rate_win": 96.0,
+      "rate_all": 95.4,
+      "hits": 477
+    },
+    {
+      "rank": 8,
+      "name": "3*d3+1*bh+1*bsL10+1",
+      "fam": "AC",
+      "kill": 7,
+      "weight": 0.96,
+      "rate_win": 96.0,
+      "rate_all": 96.0,
+      "hits": 480
+    },
+    {
       "rank": 9,
       "name": "2*sL+2*db+1*bsgL10+5",
       "fam": "C",
-      "kill": 5,
+      "kill": 3,
       "weight": 0.96,
       "rate_win": 96.0,
       "rate_all": 95.0,
@@ -278,9 +278,9 @@
     },
     {
       "rank": 10,
-      "name": "2*So+2*Sm3+2*gL+5",
-      "fam": "ABC",
-      "kill": 7,
+      "name": "2*s3+1*sum4+2*S3+6",
+      "fam": "AB",
+      "kill": 5,
       "weight": 0.95,
       "rate_win": 95.0,
       "rate_all": 95.6,
@@ -290,7 +290,7 @@
       "rank": 11,
       "name": "2*sh+2*sbL10+2*gsL10+9",
       "fam": "C",
-      "kill": 5,
+      "kill": 1,
       "weight": 0.95,
       "rate_win": 95.0,
       "rate_all": 95.4,
@@ -298,19 +298,19 @@
     },
     {
       "rank": 12,
-      "name": "3*b3+1*sg+3*P2+5",
-      "fam": "A",
-      "kill": 4,
+      "name": "2*So+2*Sm3+2*gL+5",
+      "fam": "ABC",
+      "kill": 9,
       "weight": 0.95,
       "rate_win": 95.0,
-      "rate_all": 95.2,
-      "hits": 476
+      "rate_all": 95.6,
+      "hits": 478
     },
     {
       "rank": 13,
       "name": "1*d2+2*sh+3*SPL10+2",
       "fam": "AC",
-      "kill": 5,
+      "kill": 6,
       "weight": 0.95,
       "rate_win": 95.0,
       "rate_all": 95.6,
@@ -320,7 +320,7 @@
       "rank": 14,
       "name": "2*d1+3*SP10+1*dSA+8",
       "fam": "ABC",
-      "kill": 1,
+      "kill": 0,
       "weight": 0.95,
       "rate_win": 95.0,
       "rate_all": 95.6,
@@ -330,18 +330,18 @@
   "window_stats": {
     "100": {
       "n": 100,
-      "hit": 89,
-      "pct": 89.0
+      "hit": 88,
+      "pct": 88.0
     },
     "200": {
       "n": 200,
-      "hit": 188,
-      "pct": 94.0
+      "hit": 187,
+      "pct": 93.5
     },
     "500": {
       "n": 500,
-      "hit": 486,
-      "pct": 97.2
+      "hit": 485,
+      "pct": 97.0
     },
     "1000": {
       "n": 1000,
@@ -359,6 +359,32 @@
     "locked": true
   },
   "rows": [
+    {
+      "issue": "2026323",
+      "num": "683",
+      "kill": 6,
+      "hit": false,
+      "top3": [
+        6,
+        5,
+        0
+      ],
+      "n_exp": 14,
+      "votes": [
+        1.94,
+        0.95,
+        0.0,
+        0.97,
+        0.95,
+        3.84,
+        3.88,
+        0.95,
+        0.0,
+        0.0
+      ],
+      "fname": "3*s3+1*mxmd+2*sbL10+4",
+      "fam": "ABC"
+    },
     {
       "issue": "2026322",
       "num": "784",
@@ -26331,32 +26357,6 @@
         0.95
       ],
       "fname": "2*bs+2*S3+2*bL+9",
-      "fam": "ABC"
-    },
-    {
-      "issue": "2024019",
-      "num": "953",
-      "kill": 9,
-      "hit": false,
-      "top3": [
-        9,
-        8,
-        1
-      ],
-      "n_exp": 14,
-      "votes": [
-        0.0,
-        1.91,
-        1.89,
-        0.0,
-        1.89,
-        0.95,
-        0.94,
-        0.0,
-        2.84,
-        2.85
-      ],
-      "fname": "3*d1+1*SP10+1*sh+7",
       "fam": "ABC"
     }
   ],
